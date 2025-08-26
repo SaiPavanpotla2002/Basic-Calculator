@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.sec {
+    width: 40vw;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10vh;
+    text-align: center;
+    border-top-left-radius: 4%;
+    border-top-right-radius: 4%;
+    border-bottom-left-radius: 10%;
+    border-bottom-right-radius: 10%;
+    background-color: rgba(0, 0, 0, 0.799);
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    color: aliceblue;
+}
+.h1 {
+   margin-bottom: 4vh;
+   font-size: 1.8rem;
+   color: darksalmon;
+}
+#input {
+    width: 100%;
+    padding: 0.7rem;
+    text-align: right;
+    border: none;
+    outline: none;
+    margin-bottom: 5vh;
+    font-size: 1.5rem;
+    font-style: italic;
+    color: crimson;
+    transform: skewx(-1deg);
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5vw;
+}
+button {
+    padding: 0.5rem;
+    border-radius: 10%;
+    font-size: large;
+}
+.casio {
+    font-size: 2rem;
+    margin-left: 20vw;
+    color: yellow;
+}
+span {
+    border: 1px solid;
+    padding-right:  0.6rem;
+    padding-left: 0.8rem;
+    border-bottom-left-radius: 100%;
+    border-top-left-radius: 100%;
+}
+#op {
+    background-color: rgba(255, 99, 71, 0.792);
+    color: rgba(240, 248, 255, 0.591);
+}
+#clear {
+    background-color: rgba(255, 255, 0, 0.74);
+}
+#opp {
+    background-color: rgba(128, 255, 0, 0.516);
+}
+#ooo {
+    background-color: rgba(255, 166, 0, 0.749);
+}

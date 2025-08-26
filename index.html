@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="sec">
+    <div class="circle"></div><h1 class="h1">Calculator</h1>
+   <input type="text" id="input" readonly>
+    <div class="grid">
+       <button id="clear" onclick="cleared()">Clear</button>
+       <button onclick="append(9)">9</button>
+       <button onclick="append(8)">8</button>
+        <button onclick="append(7)">7</button>
+         <button id="opp" onclick="backspace()"><span>x</span></button>
+         <button onclick="append(6)">6</button>
+          <button onclick="append(5)">5</button>
+           <button onclick="append(4)">4</button>
+           <button id="ooo" onclick="calculate()">=</button>
+            <button onclick="append(3)">3</button>
+             <button onclick="append(2)">2</button>
+              <button onclick="append(1)">1</button>
+              <button id="op" onclick="append('/')">/</button>
+               <button id="op" onclick="append('*')">*</button>
+               <button onclick="append('.')">.</button>
+                <button onclick="append(0)">0</button>
+                 <button id="op" onclick="append('-')">-</button>
+                  <button id="op" onclick="append('+')">+</button>
+
+
+    </div>
+     <h1 class="casio">Casio</h1> 
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
